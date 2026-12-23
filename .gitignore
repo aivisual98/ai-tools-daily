@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Large video projects & outputs
+AI-tools-daily-video/
+Al-tools-daily-video/
+Ai projectvideo/
+*.mp4
+*.mkv
+*.mp3
+
+# Local Open WebUI runtime, secrets & database
+ollama-open-webui/.webui_secret_key
+ollama-open-webui/venv/
+ollama-open-webui/data/
+*.db
+
+# Local IDE/agent plugins
+.agents/
