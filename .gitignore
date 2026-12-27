@@ -231,11 +231,14 @@ Ai projectvideo/
 Faceless_reels_generation/
 Voicebox/
 Freefall/
+Opensky/
 *.mp4
 *.mkv
 *.wav
 *.mp3
 *.zip
+*.exe
+*.msi
 
 # Large model weights & caches
 *.safetensors
