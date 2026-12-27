@@ -7,3 +7,4 @@ Open-source AI tools, GitHub repos, Python/Node.js scripts &amp; Windows setup g
 |---|---|---|
 | **Ollama + Open WebUI** | Windows (No Docker) | [Setup Guide](./ollama-open-webui/README.md) |
 | **Voicebox** | Windows (CPU / No Docker) | [Setup Guide](./voicebox-setup/README.md) |
+| **Freefall v0.3.2** | Windows (Preview / Safe Dry-Run) | [Setup Guide](./freefall-setup/README.md) |
