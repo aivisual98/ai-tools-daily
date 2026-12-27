@@ -228,9 +228,23 @@ __marimo__/
 AI-tools-daily-video/
 Al-tools-daily-video/
 Ai projectvideo/
+Faceless_reels_generation/
+Voicebox/
 *.mp4
 *.mkv
+*.wav
 *.mp3
+*.zip
+
+# Large model weights & caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.ckpt
+.cache/
 
 # Local Open WebUI runtime, secrets & database
 ollama-open-webui/.webui_secret_key

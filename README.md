@@ -6,3 +6,4 @@ Open-source AI tools, GitHub repos, Python/Node.js scripts &amp; Windows setup g
 | Project | Platform | Guide |
 |---|---|---|
 | **Ollama + Open WebUI** | Windows (No Docker) | [Setup Guide](./ollama-open-webui/README.md) |
+| **Voicebox** | Windows (CPU / No Docker) | [Setup Guide](./voicebox-setup/README.md) |
