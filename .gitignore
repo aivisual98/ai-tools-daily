@@ -232,6 +232,8 @@ Faceless_reels_generation/
 Voicebox/
 Freefall/
 Opensky/
+fit_80/
+node_modules/
 *.mp4
 *.mkv
 *.wav
